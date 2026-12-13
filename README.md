@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Alessia Cianci 👋
 
-<!--
-**alessia-cianci/alessia-cianci** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm learning back-end development from Brazil, with a plan to move to Italy in 2027.
 
-Here are some ideas to get you started:
+- 🌱 Currently learning Python
+- 🔧 Interested in building systems and APIs
+- 🔐 Also curious about cybersecurity
+- 🇧🇷 From Brazil, moving to Italy in 2027
+- 💬 I understand English and Italian well, and I'm practicing writing and speaking
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## My first steps
+- `ola.py` — my first Python program
+- Week 1: variables, conditions, loops, lists, dictionaries and functions
+
+Thanks for stopping by!
